@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Proyectos\\ProyectoServidor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{636ADC7A-6DF1-488D-9E78-7246935BA6DD}|ProyectoServidor.csproj|d:\\proyectos\\proyectoservidor\\dal\\productodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636ADC7A-6DF1-488D-9E78-7246935BA6DD}|ProyectoServidor.csproj|solutionrelative:dal\\productodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636ADC7A-6DF1-488D-9E78-7246935BA6DD}|ProyectoServidor.csproj|d:\\proyectos\\proyectoservidor\\bll\\productobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636ADC7A-6DF1-488D-9E78-7246935BA6DD}|ProyectoServidor.csproj|solutionrelative:bll\\productobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636ADC7A-6DF1-488D-9E78-7246935BA6DD}|ProyectoServidor.csproj|d:\\proyectos\\proyectoservidor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636ADC7A-6DF1-488D-9E78-7246935BA6DD}|ProyectoServidor.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636ADC7A-6DF1-488D-9E78-7246935BA6DD}|ProyectoServidor.csproj|d:\\proyectos\\proyectoservidor\\modelos\\modeloscomunes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636ADC7A-6DF1-488D-9E78-7246935BA6DD}|ProyectoServidor.csproj|solutionrelative:modelos\\modeloscomunes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Proyectos\\ProyectoServidor\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Proyectos\\ProyectoServidor\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAuwLIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:45:54.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductoBLL.cs",
+              "DocumentMoniker": "D:\\Proyectos\\ProyectoServidor\\BLL\\ProductoBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\ProductoBLL.cs",
+              "ToolTip": "D:\\Proyectos\\ProyectoServidor\\BLL\\ProductoBLL.cs",
+              "RelativeToolTip": "BLL\\ProductoBLL.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAIwD8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:45:20.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductoDAL.cs",
+              "DocumentMoniker": "D:\\Proyectos\\ProyectoServidor\\DAL\\ProductoDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\ProductoDAL.cs",
+              "ToolTip": "D:\\Proyectos\\ProyectoServidor\\DAL\\ProductoDAL.cs",
+              "RelativeToolTip": "DAL\\ProductoDAL.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAowK4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:44:16.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ModelosComunes.cs",
+              "DocumentMoniker": "D:\\Proyectos\\ProyectoServidor\\Modelos\\ModelosComunes.cs",
+              "RelativeDocumentMoniker": "Modelos\\ModelosComunes.cs",
+              "ToolTip": "D:\\Proyectos\\ProyectoServidor\\Modelos\\ModelosComunes.cs",
+              "RelativeToolTip": "Modelos\\ModelosComunes.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAuwF4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:42:09.392Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

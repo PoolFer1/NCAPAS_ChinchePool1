@@ -1,0 +1,26 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd" >
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Imprimir Aportes</title>
+<link class="component" href="/afiliado-web/a4j/s/3_3_3.Finalorg/richfaces/renderkit/html/css/basic_classes.xcss/DATB/eAEzK!sUGrp8hjQAENsDow__.jsf" rel="stylesheet" type="text/css" /><link class="component" href="/afiliado-web/a4j/s/3_3_3.Finalorg/richfaces/renderkit/html/css/extended_classes.xcss/DATB/eAEzK!sUGrp8hjQAENsDow__.jsf" media="rich-extended-skinning" rel="stylesheet" type="text/css" /><script type="text/javascript">window.RICH_FACES_EXTENDED_SKINNING_ON=true;</script><script src="/afiliado-web/a4j/g/3_3_3.Finalorg/richfaces/renderkit/html/scripts/skinning.js.jsf" type="text/javascript"></script><link rel="stylesheet" type="text/css" href="/afiliado-web/iess-skin-resources?file=/css/contenido.css" />
+</head>
+<body>
+<form id="frmImprimir" name="frmImprimir" method="post" action="/afiliado-web/pages/imprimirAportesAfiliado.jsf" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="frmImprimir" value="frmImprimir" />
+
+	<div id="main" align="center">
+<script type="text/javascript" language="Javascript">function dpf(f) {var adp = f.adp;if (adp != null) {for (var i = 0;i < adp.length;i++) {f.removeChild(adp[i]);}}};function apf(f, pvp) {var adp = new Array();f.adp = adp;var i = 0;for (k in pvp) {var p = document.createElement("input");p.type = "hidden";p.name = k;p.value = pvp[k];f.appendChild(p);adp[i++] = p;}};function jsfcljs(f, pvp, t) {apf(f, pvp);var ft = f.target;if (t) {f.target = t;}f.submit();f.target = ft;dpf(f);};</script>
+<a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.getElementById('frmImprimir'),{'frmImprimir:j_id3':'frmImprimir:j_id3'},'');}return false"><img src="/afiliado-web/iess-skin-resources?file=/img/componentes/reportes/ico_pdf.jpg" /><table cellpadding="1" cellspacing="1">
+<tbody>
+<tr>
+<td><img alt="" class="rich-spacer " height="0" id="frmImprimir:j_id6" src="/afiliado-web/a4j/g/3_3_3.Finalimages/spacer.gif.jsf" width="20" /></td>
+<td><span class="etiqueta">Imprimir aqu&iacute; los Aportes</span></td>
+</tr>
+</tbody>
+</table>
+</a>
+	</div><input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="H4sIAAAAAAAAAKVWbWwURRieu1J6bU2g1CAkNpSWUMCy14/rB1YsR0vp6RUKV4hCtEx35+623dsdZmd7W4gIJEoiiWBEo0kNRE38A4nRX/7TkGhCgkYS//jDEENiTPxIDAnqD/Wd2ftmj4JscpvZvXn2fd/nfeaZufwrqrUZ2mKxlIJnsRuZtZMKptTQVcx1y1SmGCEJzhyVO4zssTRy+tzv71xNtoceQcilxxAKXEDtZWjVylDLJCZXovDqoE6y+y2Lo/rp+fzQuwKofRbPY1dJYpXYJbA0zxjKONzGLJZBjUmWiWUo0zM6KyC3LIEcsTIZbGpx3ZxDtbPTutabgwbRE0tAdzNM07oay+AU8bARlL82LYGdxCaBD+iaB+wrBO0QDDFdTVeFJij8wzxcfyHg5iUC7nU4dfgUcbmHHMgDXYeh5sNxAVcMbKaUvTOzROVD579+7uJKe7MRFN0TqTlH0QlIsHRUUxiFCqN6SktbKF6HQDdNxQA7Lcsg2Lzeyk5+t/j3b0EUOIRq57HhEJcGbAGoR1R8pWF8aiI+vTOaiI1wtCFMgWc7rOc6HKUW48SOJnVDx5qluKJUCLRSBnK4bihxS8UGOfFn05HFrr9+CaJlMRRKYzutgjjjqE61HJOzBY5WyerDIrkwKFg3U0NxFBKPDoQUCa2A6fOY6diUBa1w6b9wcRQ8kIAbEI1QeY0xk5MUYat+vPThnVNnBqHGWL7GfIpy3h4nM0PYq5ffamm8cPNsnusGSuFzzcVKoozhhbhuc/fUjZZ3v8Lv1YgPLrP1Y0QCAtll4g6gjf46SHDMybhlaIQl8Dxhz1/7dPubi9cngigYR/WqgW17D87ka22wYY4mMRyt9tjRrXCCAAOGfgzPGGTIlTl2lcuVzItg+4kJcSaBajKSz0AkT0zCfuh8+Ujmyyu3ZaluQTW1YtAob7Q4lGJ4rKQ+8bxWTmgpYgM+ylzt866+0CLJ6TgoYQLT2rrvv7i6+si3NSg4hhoMC2tjWOUWi6F6nmbETgNpLh3eIRfL8mxIiF18lqM1QK9iO6Yk2yDcViai+5+djo1y1Nwd6R/sjfRtGxyY7hsY7Osh27b5AaKTk/HYrlFILHzXfyB0QxklSewYfMx7uSEKfrswZc0Rc3zxm9Eh8+1L0lyzyv0tD+Bq7uNDF2+5LqyuUrsUFG0VtwbJO/ckmpeRcFda6EWN7MVyjuqIqfIFKkWzSdy2gCb8rnt2qqWogZJOidHGu0gPyFB+9M4MiJKaSkp6Upp5zu16q9YmjJ9W6Gy5DOPSnNygOx13dYcYyhROTRCetrRdLgWh2LAJ5rcd0RWG1nqBYGrlvE/C187euhN5PSjnNRfmFWd88MpriT8O3XhKrhPIoE3unGD9aeL3QajaOHNp+LMXP7q9VwQXmT+d3YE624/jciXsxOocOJxSIZRJLflSqTF5Pli5N+Tc8cqNgz/93HJ8d96vwK7drIrw/WiwdUd3f+dgdyssMsh7e9uDJNjmyrXf7C+zCrH5bVj+tvCgYlM1X7FFcmKLlIqtqVRs8qhQRW0cDYd1aOZWG6rfCm21HAaYYWCFbAdKU+GCmwPFjHishHXVmqZaUpmlqXvTgXxKX/cQJGiDviT05Ujoq7rixKnHx00aYWEZFGsa9D73ZIPc4Sm3GuWRINAtfh78UVHL/xDByoeoOtnvW3V/rur+0qofL98bvXObtzcSJovpKksaThI9XQK7zyfpOp9D14On39XtVnx7RMznubNJ0aiL1rexivUdFIBqzrem4GgV07INJw/f/PyfN4I5jxqGCOvLra0CIZxtffcz59/XTwfzzpbN9qJ17ccJ1486hGP7cEeFWXS8UGZm3pFWmNQBlLg/k+rp6hzsaZWsCI+6Z6g210cSA/mDdtWFIA7jxYUQLJqBXVS8UEUoH1ya3z76HzyXJxuKDQAA" autocomplete="off" />
+</form>
+</body>
+</html>

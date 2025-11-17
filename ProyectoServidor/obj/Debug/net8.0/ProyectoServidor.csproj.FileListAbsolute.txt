@@ -1,0 +1,96 @@
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\ProyectoServidor.exe
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\ProyectoServidor.dll.config
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\ProyectoServidor.deps.json
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\ProyectoServidor.runtimeconfig.json
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\ProyectoServidor.dll
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\ProyectoServidor.pdb
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\System.Diagnostics.PerformanceCounter.dll
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\System.DirectoryServices.Protocols.dll
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+D:\Proyectos\ProyectoServidor\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Proyectos\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.csproj.AssemblyReference.cache
+D:\Proyectos\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyectos\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.AssemblyInfoInputs.cache
+D:\Proyectos\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.AssemblyInfo.cs
+D:\Proyectos\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.csproj.CoreCompileInputs.cache
+D:\Proyectos\ProyectoServidor\obj\Debug\net8.0\Proyecto.57602FD3.Up2Date
+D:\Proyectos\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.dll
+D:\Proyectos\ProyectoServidor\obj\Debug\net8.0\refint\ProyectoServidor.dll
+D:\Proyectos\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.pdb
+D:\Proyectos\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.genruntimeconfig.cache
+D:\Proyectos\ProyectoServidor\obj\Debug\net8.0\ref\ProyectoServidor.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\ProyectoServidor.exe
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\ProyectoServidor.dll.config
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\ProyectoServidor.deps.json
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\ProyectoServidor.runtimeconfig.json
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\ProyectoServidor.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\ProyectoServidor.pdb
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\Newtonsoft.Json.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\System.Diagnostics.PerformanceCounter.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\System.DirectoryServices.Protocols.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.csproj.AssemblyReference.cache
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.GeneratedMSBuildEditorConfig.editorconfig
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.AssemblyInfoInputs.cache
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.AssemblyInfo.cs
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.csproj.CoreCompileInputs.cache
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\obj\Debug\net8.0\Proyecto.57602FD3.Up2Date
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\obj\Debug\net8.0\refint\ProyectoServidor.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.pdb
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.genruntimeconfig.cache
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\ProyectoServidor\obj\Debug\net8.0\ref\ProyectoServidor.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\ProyectoServidor.exe
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\ProyectoServidor.dll.config
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\ProyectoServidor.deps.json
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\ProyectoServidor.runtimeconfig.json
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\ProyectoServidor.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\ProyectoServidor.pdb
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\Newtonsoft.Json.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\System.Diagnostics.PerformanceCounter.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\System.DirectoryServices.Protocols.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.csproj.AssemblyReference.cache
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.GeneratedMSBuildEditorConfig.editorconfig
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.AssemblyInfoInputs.cache
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.AssemblyInfo.cs
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.csproj.CoreCompileInputs.cache
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\obj\Debug\net8.0\Proyecto.57602FD3.Up2Date
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\obj\Debug\net8.0\refint\ProyectoServidor.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.pdb
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.genruntimeconfig.cache
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\ProyectoServidor\obj\Debug\net8.0\ref\ProyectoServidor.dll

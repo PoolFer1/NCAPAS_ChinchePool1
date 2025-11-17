@@ -1,0 +1,66 @@
+D:\Proyectos\proyecto-v1\proyecto-v1\bin\Debug\net8.0-windows\proyecto-v1.exe
+D:\Proyectos\proyecto-v1\proyecto-v1\bin\Debug\net8.0-windows\proyecto-v1.deps.json
+D:\Proyectos\proyecto-v1\proyecto-v1\bin\Debug\net8.0-windows\proyecto-v1.runtimeconfig.json
+D:\Proyectos\proyecto-v1\proyecto-v1\bin\Debug\net8.0-windows\proyecto-v1.dll
+D:\Proyectos\proyecto-v1\proyecto-v1\bin\Debug\net8.0-windows\proyecto-v1.pdb
+D:\Proyectos\proyecto-v1\proyecto-v1\obj\Debug\net8.0-windows\proyecto-v1.csproj.GenerateResource.cache
+D:\Proyectos\proyecto-v1\proyecto-v1\obj\Debug\net8.0-windows\proyecto-v1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyectos\proyecto-v1\proyecto-v1\obj\Debug\net8.0-windows\proyecto-v1.AssemblyInfoInputs.cache
+D:\Proyectos\proyecto-v1\proyecto-v1\obj\Debug\net8.0-windows\proyecto-v1.AssemblyInfo.cs
+D:\Proyectos\proyecto-v1\proyecto-v1\obj\Debug\net8.0-windows\proyecto-v1.csproj.CoreCompileInputs.cache
+D:\Proyectos\proyecto-v1\proyecto-v1\obj\Debug\net8.0-windows\proyecto-v1.dll
+D:\Proyectos\proyecto-v1\proyecto-v1\obj\Debug\net8.0-windows\refint\proyecto-v1.dll
+D:\Proyectos\proyecto-v1\proyecto-v1\obj\Debug\net8.0-windows\proyecto-v1.pdb
+D:\Proyectos\proyecto-v1\proyecto-v1\obj\Debug\net8.0-windows\proyecto-v1.genruntimeconfig.cache
+D:\Proyectos\proyecto-v1\proyecto-v1\obj\Debug\net8.0-windows\ref\proyecto-v1.dll
+D:\Proyectos\proyecto-v1\proyecto-v1\obj\Debug\net8.0-windows\proyecto_v1.Properties.Resources.resources
+D:\Proyectos\proyecto-v1\proyecto-v1\obj\Debug\net8.0-windows\proyecto_v1.login.resources
+D:\Proyectos\proyecto-v1\proyecto-v1\obj\Debug\net8.0-windows\proyecto_v1.principal.resources
+D:\Proyectos\proyecto-v1\proyecto-v1\obj\Debug\net8.0-windows\proyecto_v1.usuarios.resources
+D:\Proyectos\proyecto-v1\proyecto-v1\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+D:\Proyectos\proyecto-v1\proyecto-v1\obj\Debug\net8.0-windows\proyecto-v1.csproj.AssemblyReference.cache
+D:\Proyectos\proyecto-v1\proyecto-v1\obj\Debug\net8.0-windows\proyecto.4F7BC93A.Up2Date
+D:\Proyectos\proyecto-v1\proyecto-v1\obj\Debug\net8.0-windows\proyecto_v1.users_insertar.resources
+D:\Proyectos\proyecto-v1\proyecto-v1\bin\Debug\net8.0-windows\proyecto-v1.dll.config
+D:\Proyectos\proyecto-v1\proyecto-v1\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+D:\Proyectos\proyecto-v1\proyecto-v1\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+D:\Proyectos\proyecto-v1\proyecto-v1\bin\Debug\net8.0-windows\System.Security.Cryptography.ProtectedData.dll
+D:\Proyectos\proyecto-v1\proyecto-v1\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+D:\Proyectos\proyecto-v1\proyecto-v1\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\Proyectos\proyecto-v1\proyecto-v1\obj\Debug\net8.0-windows\proyecto_v1.productos_list.resources
+D:\Proyectos\proyecto-v1\proyecto-v1\obj\Debug\net8.0-windows\proyecto_v1.productos_insert.resources
+D:\Proyectos\proyecto-v1\proyecto-v1\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+D:\Proyectos\proyecto-v1\proyecto-v1\bin\Debug\net8.0-windows\itextsharp.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\obj\Debug\net8.0-windows\proyecto-v1.csproj.AssemblyReference.cache
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\obj\Debug\net8.0-windows\proyecto_v1.login.resources
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\obj\Debug\net8.0-windows\proyecto_v1.principal.resources
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\obj\Debug\net8.0-windows\proyecto_v1.productos_insert.resources
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\obj\Debug\net8.0-windows\proyecto_v1.productos_list.resources
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\obj\Debug\net8.0-windows\proyecto_v1.Properties.Resources.resources
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\obj\Debug\net8.0-windows\proyecto_v1.users_insertar.resources
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\obj\Debug\net8.0-windows\proyecto_v1.usuarios.resources
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\obj\Debug\net8.0-windows\proyecto-v1.csproj.GenerateResource.cache
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\obj\Debug\net8.0-windows\proyecto-v1.GeneratedMSBuildEditorConfig.editorconfig
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\obj\Debug\net8.0-windows\proyecto-v1.AssemblyInfoInputs.cache
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\obj\Debug\net8.0-windows\proyecto-v1.AssemblyInfo.cs
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\obj\Debug\net8.0-windows\proyecto-v1.csproj.CoreCompileInputs.cache
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\bin\Debug\net8.0-windows\proyecto-v1.exe
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\bin\Debug\net8.0-windows\proyecto-v1.dll.config
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\bin\Debug\net8.0-windows\proyecto-v1.deps.json
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\bin\Debug\net8.0-windows\proyecto-v1.runtimeconfig.json
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\bin\Debug\net8.0-windows\proyecto-v1.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\bin\Debug\net8.0-windows\proyecto-v1.pdb
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\bin\Debug\net8.0-windows\itextsharp.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\bin\Debug\net8.0-windows\System.Security.Cryptography.ProtectedData.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\obj\Debug\net8.0-windows\proyecto.4F7BC93A.Up2Date
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\obj\Debug\net8.0-windows\proyecto-v1.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\obj\Debug\net8.0-windows\refint\proyecto-v1.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\obj\Debug\net8.0-windows\proyecto-v1.pdb
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\obj\Debug\net8.0-windows\proyecto-v1.genruntimeconfig.cache
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\Proyecto\proyecto-v1\obj\Debug\net8.0-windows\ref\proyecto-v1.dll
